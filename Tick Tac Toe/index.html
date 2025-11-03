@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Play Tic-Tac-Toe online - Player vs Player or vs Computer with multiple difficulty levels">
+    <meta name="theme-color" content="#667eea">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Theme Toggle Button -->
+        <div class="theme-toggle-container">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="toggle-icon">🌙</span>
+            </button>
+        </div>
+        
+        <!-- Game Title -->
+        <h1 class="game-title">Tic-Tac-Toe</h1>
+        
+        <!-- Game Mode Selection -->
+        <div class="game-mode-selection" id="gameModeSelection">
+            <h2>Choose Game Mode</h2>
+            <div class="mode-buttons">
+                <button class="mode-btn" id="pvpBtn" data-mode="pvp">
+                    <span class="mode-icon">👥</span>
+                    <span class="mode-text">Player vs Player</span>
+                </button>
+                <button class="mode-btn" id="pvcBtn" data-mode="pvc">
+                    <span class="mode-icon">🤖</span>
+                    <span class="mode-text">Player vs Computer</span>
+                </button>
+            </div>
+            <div class="difficulty-selection" id="difficultySelection" style="display: none;">
+                <h3>Select Difficulty</h3>
+                <div class="difficulty-buttons">
+                    <button class="difficulty-btn" data-difficulty="easy">Easy</button>
+                    <button class="difficulty-btn" data-difficulty="medium">Medium</button>
+                    <button class="difficulty-btn" data-difficulty="hard">Hard</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Game Area (Initially Hidden) -->
+        <div class="game-area" id="gameArea" style="display: none;">
+            <!-- Game Status Display -->
+            <div class="game-status">
+                <p id="game-message">Player X's Turn</p>
+            </div>
+        
+        <!-- Game Board - 3x3 Grid -->
+        <div class="game-board" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+        
+        <!-- Game Controls -->
+        <div class="game-controls">
+            <button class="reset-btn" id="resetBtn">Reset Game</button>
+            <button class="mode-switch-btn" id="modeSwitchBtn">Change Mode</button>
+        </div>
+        
+        <!-- Game Instructions -->
+        <div class="instructions">
+            <p id="instructionText">Click on any empty cell to make your move!</p>
+            <p>Get three in a row to win!</p>
+        </div>
+        </div>
+    </div>
+    
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
